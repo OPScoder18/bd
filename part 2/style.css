@@ -1,0 +1,221 @@
+/* ===== Base Styles ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #ffb6c1, #ffe4e1, #ff69b4);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  animation: backgroundShift 15s ease-in-out infinite alternate;
+}
+
+@keyframes backgroundShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+#confetti {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+  font-size: 2.8em;
+  color: #fff;
+  text-shadow: 2px 2px 10px #ff69b4;
+  margin-bottom: 15px;
+}
+
+.photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  margin: 20px 0;
+  object-fit: cover;
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.8);
+  transition: transform 0.3s ease;
+}
+
+.photo:hover {
+  transform: scale(1.05) rotate(-2deg);
+}
+
+.message {
+  font-size: 1.15em;
+  max-width: 700px;
+  margin: 0 auto 25px;
+  color: #fff;
+  line-height: 1.6;
+  text-shadow: 1px 1px 3px #ff69b4;
+}
+
+.countdown-container {
+  margin-top: 25px;
+}
+
+#countdown {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #ffb6c1;
+  text-shadow: 1px 1px 5px #fff;
+  margin-top: 10px;
+}
+
+button {
+  background: linear-gradient(135deg, #ff69b4, #ff85c1);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: 0.4s;
+  margin-top: 20px;
+  box-shadow: 0 5px 15px rgba(255,105,180,0.4);
+}
+
+button:hover {
+  background: linear-gradient(135deg, #ff85c1, #ff69b4);
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255,105,180,0.6);
+}
+
+.hidden {
+  display: none;
+}
+
+#surprise {
+  margin-top: 20px;
+  padding: 15px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255,105,180,0.7);
+  animation: fadeIn 1s ease-in;
+}
+
+#hearts {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.heart {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  background-color: #ff69b4;
+  transform: rotate(45deg);
+  bottom: 0;
+  border-radius: 3px;
+  animation: floatHeart 3s linear forwards;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  background-color: #ff69b4;
+  border-radius: 50%;
+}
+
+.heart::before {
+  top: -11px;
+  left: 0;
+}
+
+.heart::after {
+  top: 0;
+  left: -11px;
+}
+
+@keyframes floatHeart {
+  0% { transform: translateY(0) rotate(45deg); opacity: 1; }
+  100% { transform: translateY(-350px) rotate(45deg); opacity: 0; }
+}
+
+.gallery {
+  margin-top: 35px;
+}
+
+.photos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.photos img {
+  width: 200px;
+  height: 200px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 0 20px rgba(255,182,193,0.8);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.photos img:hover {
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 0 30px rgba(255,105,180,0.9);
+}
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* ===== Responsive ===== */
+@media only screen and (max-width: 480px) {
+  h1 { font-size: 1.6em; }
+  .photo { width: 120px; height: 120px; }
+  .message { font-size: 0.95em; }
+  button { font-size: 0.9em; padding: 10px 20px; }
+  #hearts { height: 150px; }
+  .photos img { width: 90px; height: 90px; }
+}
+
+@media only screen and (min-width: 481px) and (max-width: 768px) {
+  h1 { font-size: 2em; }
+  .photo { width: 150px; height: 150px; }
+  .message { font-size: 1em; }
+  button { font-size: 1em; padding: 12px 24px; }
+  #hearts { height: 180px; }
+  .photos img { width: 120px; height: 120px; }
+}
+
+@media only screen and (min-width: 769px) and (max-width: 1200px) {
+  h1 { font-size: 2.4em; }
+  .photo { width: 160px; height: 160px; }
+  .message { font-size: 1.05em; }
+  button { font-size: 1.1em; padding: 14px 28px; }
+  #hearts { height: 220px; }
+  .photos img { width: 150px; height: 150px; }
+}
+
+@media only screen and (min-width: 1201px) {
+  h1 { font-size: 2.8em; }
+  .photo { width: 180px; height: 180px; }
+  .message { font-size: 1.15em; }
+  button { font-size: 1.2em; padding: 16px 32px; }
+  #hearts { height: 250px; }
+  .photos img { width: 200px; height: 200px; }
+}

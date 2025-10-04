@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday My Love ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background Confetti -->
+  <canvas id="confetti"></canvas>
+
+  <!-- Background Music (30s) -->
+  <audio id="bgMusic" autoplay>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <div class="container">
+    <h1>🎉 Happy Birthday, <span id="name">My Love ❤️</span> 🎉</h1>
+    <img src="https://i.imgur.com/DPvmQCL.png" alt="Girlfriend" class="photo" />
+
+    <p class="message">
+      You make my world brighter every single day.  
+      On your special day, I just want to remind you how much I love you 💕  
+      Wishing you endless smiles, love, and joy — today and always!
+    </p>
+
+    <!-- Countdown -->
+    <div class="countdown-container">
+      <h2>⏳ Countdown to Your Next Birthday 🎂</h2>
+      <p id="countdown"></p>
+    </div>
+
+    <!-- Surprise Button -->
+    <button id="surpriseBtn">Click for a Surprise 🎁</button>
+
+    <!-- Surprise Message & Floating Hearts -->
+    <div id="surprise" class="hidden">
+      <h2>💖 I Love You Forever 💖</h2>
+      <p>You’re my sunshine, my reason to smile, my everything!</p>
+      <div id="hearts"></div>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery">
+      <h3>Our Memories Together 💫</h3>
+      <div class="photos">
+        <img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZnJlZSUyMGltYWdlc3xlbnwwfHwwfHx8MA%3D%3D" alt="Memory 1" />
+        <img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZnJlZSUyMGltYWdlc3xlbnwwfHwwfHx8MA%3D%3D" alt="Memory 2" />
+        <img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZnJlZSUyMGltYWdlc3xlbnwwfHwwfHx8MA%3D%3D" alt="Memory 3" />
+      </div>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
